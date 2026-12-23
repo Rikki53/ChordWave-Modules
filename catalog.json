@@ -1,1 +1,112 @@
-{"modules":[{"adds":["look"],"author":"SaikoKurami","description":"Player theme by SaikoKurami","name":"Kanso v1.0.0","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/kanso-v1.0.0"},{"adds":["look"],"author":"alec","description":"Player theme by alec","name":"VitroPlayer v1.0-test","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/vitroplayer-1.0-test"},{"adds":["look"],"author":"alec","description":"Player theme by alec","name":"VitroPlayer v1.0","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/vitroplayer-1.0"},{"adds":["look"],"author":"XENOX","description":"Player theme by XENOX","name":"AURORA MIRROR v1.93","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v1.93"},{"adds":["look"],"author":"XENOX","description":"Player theme by XENOX","name":"AURORA MIRROR v2","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v2"},{"adds":["look"],"author":"XENOX","description":"Player theme by XENOX","name":"AURORA MIRROR v3","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v3"},{"adds":["look"],"author":"XENOX","description":"Player theme by XENOX","name":"AURORA MIRROR v4","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v4"},{"adds":["look"],"author":"AdZell","description":"Player theme by AdZell","name":"Retro Deck v1.0","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/retro-deck-v1.0"},{"adds":["look"],"author":"AdZell","description":"Player theme by AdZell","name":"Retro Deck v1.1","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/retro-deck-v1.1"},{"adds":["look"],"author":"Anh Huy 50chục","description":"Player theme by Anh Huy 50chục","name":"glitch theme v2.31","url":"https://github.com/Rikki53/ChordWave-Modules/releases/tag/glitch-theme-v2.31"}]}
+{
+  "modules": [
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "SaikoKurami",
+      "description": "Player theme by SaikoKurami",
+      "name": "Kanso v1.0.0",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/kanso-v1.0.0",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/kanso-v1.0.0-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/kanso-v1.0.0-banner.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "alec",
+      "description": "Player theme by alec",
+      "name": "VitroPlayer v1.0-test",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/vitroplayer-1.0-test",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/vitroplayer-1.0-test-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/vitroplayer-1.0-test-banner.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "alec",
+      "description": "Player theme by alec",
+      "name": "VitroPlayer v1.0",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/vitroplayer-1.0",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/vitroplayer-1.0-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/vitroplayer-1.0-banner.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "XENOX",
+      "description": "Player theme by XENOX",
+      "name": "AURORA MIRROR v1.93",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v1.93"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "XENOX",
+      "description": "Player theme by XENOX",
+      "name": "AURORA MIRROR v2",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v2",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/aurora-mirror-v2-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/aurora-mirror-v2-icon.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "XENOX",
+      "description": "Player theme by XENOX",
+      "name": "AURORA MIRROR v3",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v3",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/aurora-mirror-v3-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/aurora-mirror-v3-banner.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "XENOX",
+      "description": "Player theme by XENOX",
+      "name": "AURORA MIRROR v4",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/aurora-mirror-v4",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/aurora-mirror-v4-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/aurora-mirror-v4-banner.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "AdZell",
+      "description": "Player theme by AdZell",
+      "name": "Retro Deck v1.0",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/retro-deck-v1.0",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/retro-deck-v1.0-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/retro-deck-v1.0-icon.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "AdZell",
+      "description": "Player theme by AdZell",
+      "name": "Retro Deck v1.1",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/retro-deck-v1.1",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/retro-deck-v1.1-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/retro-deck-v1.1-icon.webp"
+    },
+    {
+      "adds": [
+        "look"
+      ],
+      "author": "Anh Huy 50chục",
+      "description": "Player theme by Anh Huy 50chục",
+      "name": "glitch theme v2.31",
+      "url": "https://github.com/Rikki53/ChordWave-Modules/releases/tag/glitch-theme-v2.31",
+      "icon": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/glitch-theme-v2.31-icon.webp",
+      "banner": "https://raw.githubusercontent.com/Rikki53/ChordWave-Modules/main/images/glitch-theme-v2.31-banner.webp"
+    }
+  ]
+}
